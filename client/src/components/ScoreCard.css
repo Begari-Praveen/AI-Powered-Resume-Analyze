@@ -1,0 +1,51 @@
+/* ScoreCard.css */
+.score-card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.score-card h3 {
+  color: #34495e;
+  margin-bottom: 20px;
+}
+
+.score-circle {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.score-svg {
+  transform: rotate(-90deg);
+}
+
+.score-progress {
+  transition: stroke-dashoffset 1s ease-in-out;
+}
+
+.score-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.score-number {
+  font-size: 36px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.score-label {
+  font-size: 14px;
+  color: #7f8c8d;
+  margin-top: 5px;
+}
+
+.score-description {
+  color: #7f8c8d;
+  font-size: 14px;
+}

@@ -1,0 +1,100 @@
+/* FileUpload.css */
+.file-upload {
+  margin-bottom: 20px;
+}
+
+.upload-form {
+  border: 2px dashed #bdc3c7;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  transition: border-color 0.3s, background-color 0.3s;
+  background-color: #fafafa;
+}
+
+.upload-form.drag-active {
+  border-color: #3498db;
+  background-color: #ecf0f1;
+}
+
+.file-input {
+  display: none;
+}
+
+.upload-area {
+  cursor: pointer;
+}
+
+.upload-icon {
+  font-size: 48px;
+  color: #bdc3c7;
+  margin-bottom: 20px;
+}
+
+.upload-text {
+  color: #34495e;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.upload-link {
+  color: #3498db;
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+.upload-link:hover {
+  color: #2980b9;
+}
+
+.upload-hint {
+  color: #7f8c8d;
+  font-size: 14px;
+}
+
+.file-selected {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.file-icon {
+  font-size: 32px;
+  margin-right: 15px;
+}
+
+.file-info {
+  flex: 1;
+}
+
+.file-name {
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.file-size {
+  color: #7f8c8d;
+  font-size: 14px;
+}
+
+.change-file-btn {
+  background-color: #95a5a6;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.change-file-btn:hover {
+  background-color: #7f8c8d;
+}

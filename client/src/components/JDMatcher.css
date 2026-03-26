@@ -1,0 +1,93 @@
+/* JDMatcher.css */
+.jd-matcher {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.jd-matcher h3 {
+  color: #34495e;
+  margin-bottom: 20px;
+}
+
+.match-score {
+  margin-bottom: 30px;
+}
+
+.match-bar {
+  background-color: #ecf0f1;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.match-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #e74c3c 0%, #f39c12 50%, #27ae60 100%);
+  transition: width 1s ease-in-out;
+}
+
+.match-text {
+  text-align: center;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.matched-keywords,
+.missing-keywords {
+  margin-bottom: 20px;
+}
+
+.matched-keywords h4,
+.missing-keywords h4 {
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+.keywords-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.keyword-tag {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.keyword-tag.matched {
+  background-color: #27ae60;
+  color: white;
+}
+
+.keyword-tag.missing {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.gap-analysis h4 {
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+.gap-list {
+  list-style: none;
+  padding: 0;
+}
+
+.gap-item {
+  color: #2c3e50;
+  margin-bottom: 8px;
+  padding-left: 15px;
+  position: relative;
+}
+
+.gap-item:before {
+  content: '⚠️';
+  position: absolute;
+  left: 0;
+}
